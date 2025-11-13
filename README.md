@@ -96,3 +96,8 @@ The main model is a **10 Layer Deep CNN Architecture**, which is optimized for e
 <img src="client/public/df3.png"/>
 <img src="client/public/df5.png"/>
 <img src="client/public/df4.png"/>
+
+
+## Credit
+- Special thank to harshpx git repo: https://github.com/harshpx/deepfake-detection/tree/main 
+- Out codebase is based on the above git repo project
